@@ -1,0 +1,10 @@
+real y,c,a,t !Variáveis da função y(t) = c (1 - e^(-at)), onde t é variavel e a,c são constantes
+
+open (1,file = "cexponencial.dat") !Criação do arquivo
+c=1
+a=0.5 
+do t=0 , 20 ,0.1 !range de t, variando de 0,1 em 0,1
+y=c*(1-exp(-a*t)) !função em que se deseja a obtenção de dados
+write(1,*)t,y !Escrita dos dados obtidos
+ENDDO !fim do loop
+End 
